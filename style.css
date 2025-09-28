@@ -1,0 +1,19 @@
+h3{
+    text-align: center;
+}
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+  }
+
+main {
+    flex: 1 0 auto;
+  }
+.card-image {
+  border-radius: 10px;
+}
+
+.textenav{
+  margin-left: 10px;
+}
